@@ -1,0 +1,1 @@
+<p>&#169 Bean Pringles, 2026</p>
