@@ -1,1 +1,2 @@
-<p>&#169 Bean Pringles, 2026</p>
+<p>&copy; 2026 <a href="https://beanpringles.dev">Bean Pringles, <a href="https://github.com/Quill">Repository</a>
+
