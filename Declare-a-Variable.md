@@ -1,22 +1,13 @@
-To declare a variable, you must use the let keyword:
-
-```Quill
-let <varname>: <type> = <value>
-```
-
-For example, creating the variable x with the value of 3 you would do:
-
-```Quill
-let x: i32 = 3
-```
-
-To declare a string, y, with a value of "Hello, World!" you would do:
-
-```Quill
-let y: string = "Hello, World!"
-```
-
-The variable types supported are:
+<p>To declare a variable, you must use the let keyword:</p>
+<pre><code class="lang-Quill"><span class="hljs-keyword">let</span> <span class="hljs-symbol">&lt;varname&gt;</span>: <span class="hljs-symbol">&lt;type&gt;</span> = <span class="hljs-symbol">&lt;value&gt;</span>
+</code></pre>
+<p>For example, creating the variable x with the value of 3 you would do:</p>
+<pre><code class="lang-Quill"><span class="hljs-keyword">let</span> x: <span class="hljs-attr">i32</span> = <span class="hljs-number">3</span>
+</code></pre>
+<p>To declare a string, y, with a value of &quot;Hello, World!&quot; you would do:</p>
+<pre><code class="lang-Quill"><span class="hljs-keyword">let</span> y: <span class="hljs-keyword">string</span> = <span class="hljs-string">"Hello, World!"</span>
+</code></pre>
+<p>The variable types supported are:</p>
 
 <ui> 
  <li>String</li>
