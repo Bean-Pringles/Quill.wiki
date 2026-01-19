@@ -31,6 +31,13 @@
 -target=batch
 ```
 
+<h3>Python</h3>
+<p>Compiled to the Python target, and is passed through the flag:</p>
+
+```Shell
+-target=python
+```
+
 <h3>Rust</h3>
 <p>Compiled to the rust target, and is passed through the flag:</p>
 
