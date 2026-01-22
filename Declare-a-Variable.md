@@ -1,3 +1,4 @@
+<h2>Mutable Variables</h2>
 <p>To declare a variable, you must use the let keyword:</p>
 <pre><code class="lang-Quill"><span class="hljs-keyword">let</span> <span class="hljs-symbol">&lt;varname&gt;</span>: <span class="hljs-symbol">&lt;type&gt;</span> = <span class="hljs-symbol">&lt;value&gt;</span>
 </code></pre>
@@ -16,3 +17,8 @@
  <li>float</li>
  <li>string</li>
 </ui>
+
+<h2>Immutable Varibles</h2>
+<p>To declare an immutable variable, you use the keyword const. It has the same syntax as the let command, except the main keyword.</p>
+<pre><code class="lang-Quill"><span class="hljs-keyword">const</span> x: <span class="hljs-attr">i32</span> = <span class="hljs-number">3</span>
+</code></pre>
